@@ -1,0 +1,350 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 10%;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(10px);
+}
+
+nav h1{
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bfff;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle at top,#1e3a8a,#050816);
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #00bfff;
+
+    box-shadow:0 0 30px #00bfff;
+
+    margin-bottom:30px;
+
+    animation:float 3s ease-in-out infinite;
+}
+
+.hero h2{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:28px;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+/* BUTTONS */
+
+.btn{
+    display:inline-block;
+
+    margin:10px;
+
+    padding:14px 35px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:
+    linear-gradient(45deg,#00bfff,#2563eb);
+
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px #00bfff;
+}
+
+/* SECTIONS */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+
+/* ABOUT */
+
+#about{
+
+    text-align:center;
+
+    background:
+    linear-gradient(to bottom,#050816,#0f172a);
+}
+
+#about p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#cbd5e1;
+
+    font-size:20px;
+}
+
+
+/* PROJECTS */
+
+/* PROJECTS */
+
+#projects{
+
+    background:#0f172a;
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:45px;
+
+    margin-bottom:60px;
+}
+
+.project-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:40px;
+}
+
+.project-card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(10px);
+
+    transition:0.4s;
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 0 25px rgba(0,191,255,0.4);
+}
+
+.project-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+}
+
+.project-card h3{
+
+    font-size:28px;
+
+    margin:20px;
+}
+
+.project-card p{
+
+    margin:0 20px 20px;
+
+    color:#cbd5e1;
+
+    line-height:1.7;
+}
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    padding:0 20px 20px;
+}
+
+.tech-stack span{
+
+    background:#1e293b;
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    font-size:14px;
+}
+
+.project-card .btn{
+
+    margin:20px;
+
+    display:inline-block;
+}
+
+/* CONTACT */
+
+/* CONTACT */
+
+#contact{
+
+    text-align:center;
+
+    background:
+    linear-gradient(to bottom,#0f172a,#050816);
+}
+
+.contact-container{
+
+    margin-top:40px;
+}
+
+.contact-container p{
+
+    margin:20px 0;
+
+    font-size:20px;
+
+    color:#cbd5e1;
+}
+
+.contact-container a{
+
+    color:#00bfff;
+
+    text-decoration:none;
+}
+
+.contact-container a:hover{
+
+    text-decoration:underline;
+}
+
+/* ANIMATION */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero h2{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:20px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+}
